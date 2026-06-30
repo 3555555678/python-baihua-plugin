@@ -1,0 +1,8 @@
+<plugins>
+    <plugin id="com.pythonhelper.baihua"
+            url="https://github.com/3555555678/python-baihua-plugin/releases/download/v1.0.1/python-baihua-plugin-1.0.1.zip"
+            version="1.0.1">
+        <name>Python 白话助手</name>
+        <description>为 Python 零基础学习者提供 AI 驱动的大白话解释</description>
+    </plugin>
+</plugins>
